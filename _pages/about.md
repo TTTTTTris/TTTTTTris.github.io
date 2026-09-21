@@ -72,11 +72,11 @@ You can find my publications on <a href='https://scholar.google.com/citations?us
 </div>
 
 - [LoRi: Low-Rank Distillation for Implicit Reasoning](https://arxiv.org/abs/2606.05315), Ryan Solgi, **Jiayi Tian**, Zheng Zhang, **Findings of EMNLP 2026**
+- [Activation-Informed Pareto-Guided Low-Rank Compression for Efficient LLM/VLM](https://arxiv.org/abs/2510.05544), Ryan Solgi, Parsa Madinei, **Jiayi Tian**, Rupak Swaminathan, Jing Liu, Nathan Susanj, Zheng Zhang, **AACL 2026**
 - [IAPO: Input Attribution-Aware Policy Optimization for Tool Use in Small Multimodal Agents](https://arxiv.org/abs/2606.11652), Yifan Yang, Zhen Zhang, **Jiayi Tian**, Liyan Tan, Zheng Zhang, **arXiv 2026**
 - [FETTA: Flexible and Efficient Hardware Accelerator for Tensorized Neural Network Training](https://arxiv.org/abs/2504.06474), Jinming Lu, **Jiayi Tian**, Hai Li, Ian Young, Zheng Zhang, **IEEE TCAD 2026**
 - [Ultra Memory-Efficient On-FPGA Training of Transformers via Tensor-Compressed Optimization](https://ieeexplore.ieee.org/document/11121368), **Jiayi Tian**, Jinming Lu, Hai Li, Xiangwei Wang, Cong (Callie) Hao, Ian Young, Zheng Zhang, **IEEE TCAD 2025**
 - [Tensor-Compressed and Fully-Quantized Training of Neural PDE Solvers](https://arxiv.org/abs/2512.09202), Jinming Lu, **Jiayi Tian**, Yequan Zhao, Hai Li, Zheng Zhang, **arXiv 2025**
-- [Activation-Informed Pareto-Guided Low-Rank Compression for Efficient LLM/VLM](https://arxiv.org/abs/2510.05544), Ryan Solgi, Parsa Madinei, **Jiayi Tian**, Rupak Swaminathan, Jing Liu, Nathan Susanj, Zheng Zhang, **arXiv 2025**
 - [BEBERT: Efficient and Robust Binary Ensemble BERT](https://ieeexplore.ieee.org/document/10096223), **Jiayi Tian**, Chao Fang, Haonan Wang, Zhongfeng Wang, **ICASSP 2023** \| [**Code**](https://github.com/TTTTTTris/BEBERT.git)
 
 ## Mentorship

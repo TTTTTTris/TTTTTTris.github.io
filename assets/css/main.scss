@@ -107,3 +107,13 @@ h1:before, .anchor:before {
     background-color: #00369f;
     font-size: .8em;
 }
+/* The sidebar's location and employer lines are long prose, but
+   `.author__urls li` is `white-space: nowrap` -- a rule meant for the short
+   social links. Long values overflowed the narrow sidebar and ran into the
+   main column. Let them wrap, with a hanging indent so continuation lines
+   align under the text rather than under the icon. */
+.author__urls li {
+    white-space: normal;
+    padding-left: 1.4em;
+    text-indent: -1.4em;
+}
