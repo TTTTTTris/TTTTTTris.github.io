@@ -12,11 +12,12 @@ redirect_from:
 
 I am a Ph.D. candidate in Computer Engineering at the **University of California, Santa Barbara** (expected 2027), where I also received my M.S. in Computer Engineering. Before that, I received my B.Eng. in Electrical Engineering from **Nanjing University**.
 
-My research is on **efficient large language model (LLM) training and inference** and **efficient chain-of-thought (CoT) reasoning through algorithm–system co-design**. I work across the stack, from compression algorithms down to the hardware that runs them: model and KV-cache compression, pruning, low-rank decomposition, quantization, early exit, knowledge distillation, speculative decoding and reasoning, and efficient agentic systems. This work has appeared at COLM, MLSys, EACL, EMNLP, ICASSP, and IEEE TCAD, and was developed in part during research internships at **Intel** and a co-op at **AMD-Xilinx**.
+My research is on **efficient large language model (LLM) training and inference** and **efficient chain-of-thought (CoT) reasoning through algorithm–system co-design**. I work across the stack, from compression algorithms down to the hardware that runs them: model and KV-cache compression, pruning, low-rank decomposition, quantization, early exit, knowledge distillation, speculative decoding and reasoning, and efficient agentic systems. This work has appeared at MLSys, ICLR, COLM, EMNLP, EACL, AACL, ICASSP, and IEEE TCAD, and was developed in part during research internships at **Intel** and a co-op at **AMD-Xilinx**.
 
 You can find my publications on <a href='https://scholar.google.com/citations?user=lUdGlCkAAAAJ'>Google Scholar</a>.
 
 # 🔥 News
+- *2026.12*: &nbsp;🎉 *ReFold: Context Folding for Long-Horizon Coding Agents* accepted to the Fifteenth International Conference on Learning Representations (**ICLR 2027**).
 - *2026.08*: &nbsp;🎉 *LoRi: Low-Rank Distillation for Implicit Reasoning* accepted to Findings of the Association for Computational Linguistics: **EMNLP 2026**.
 - *2026.07*: &nbsp;🎓 Advanced to Ph.D. candidacy in Computer Engineering at **UC Santa Barbara**.
 - *2026.07*: &nbsp;🎉 *RankGuide: Tensor-Rank-Guided Routing and Steering for Efficient Reasoning* accepted to the Third Conference on Language Modeling (**COLM 2026**).
@@ -71,6 +72,7 @@ You can find my publications on <a href='https://scholar.google.com/citations?us
 </div>
 </div>
 
+- [ReFold: Context Folding for Long-Horizon Coding Agents](https://arxiv.org/abs/2610.07863), Yupeng Su, **Jiayi Tian**, Zheng Zhang, Souvik Kundu, **ICLR 2027**
 - [LoRi: Low-Rank Distillation for Implicit Reasoning](https://arxiv.org/abs/2606.05315), Ryan Solgi, **Jiayi Tian**, Zheng Zhang, **Findings of EMNLP 2026**
 - [Activation-Informed Pareto-Guided Low-Rank Compression for Efficient LLM/VLM](https://arxiv.org/abs/2510.05544), Ryan Solgi, Parsa Madinei, **Jiayi Tian**, Rupak Swaminathan, Jing Liu, Nathan Susanj, Zheng Zhang, **AACL 2026**
 - [IAPO: Input Attribution-Aware Policy Optimization for Tool Use in Small Multimodal Agents](https://arxiv.org/abs/2606.11652), Yifan Yang, Zhen Zhang, **Jiayi Tian**, Liyan Tan, Zheng Zhang, **arXiv 2026**
@@ -89,6 +91,7 @@ You can find my publications on <a href='https://scholar.google.com/citations?us
 - *2019.09 - 2023.06*, **B.Eng. in Electrical Engineering**, Nanjing University, China. (GPA 4.50/5.0)
 
 # 💻 Internships
+- *2027.01 (incoming)*, **Student Researcher**, [Google](https://research.google/), Sunnyvale, CA, USA. Mentor: [Qianao Ju](https://www.linkedin.com/in/qianao-ju-50a50646/). KV-cache optimization for efficient LLM inference via algorithm–system co-design on looped Transformers.
 - *2025.06 - 2025.09*, **Research Intern**, [Intel Corporation](https://www.intel.com/), Hillsboro, OR, USA. Mentor: [Souvik Kundu](https://ksouvik52.github.io/). Proposed SkipKV, a training-free KV-cache compression framework with a dynamic latent thoughts-type steering mechanism for concise and stable reasoning (MLSys 2026).
 - *2024.06 - 2024.09*, **Research Intern**, [Intel Corporation](https://www.intel.com/), Hillsboro, OR, USA. Mentor: [Hai Li](https://www.linkedin.com/in/hai-li-1826b740). Built a tensor-compressed Transformer training accelerator on FPGA with a bidirectional tensor contraction scheme, reaching up to 51× memory efficiency and 4× energy efficiency vs. an NVIDIA RTX 3090 (IEEE TCAD 2025).
 - *2023.06 - 2023.09*, **Co-Op/Intern**, AMD-Xilinx Technology, Beijing, China. Developed a C++/HLS Transformer training framework with custom tensorized linear layers and nonlinear operators, achieving 30×~52× model size savings for end-to-end Transformer training.
